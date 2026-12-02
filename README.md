@@ -34,7 +34,7 @@ instala as dependências, roda `dbt seed`, `dbt run` e `dbt test` e consulta os 
 
 ## Vídeo de apresentação
 
-[Assistir ao vídeo](COLE_AQUI_O_LINK_DO_VIDEO)
+[Assistir ao vídeo](https://youtu.be/sbxT9dD7pNk)
 
 ## Estrutura
 
